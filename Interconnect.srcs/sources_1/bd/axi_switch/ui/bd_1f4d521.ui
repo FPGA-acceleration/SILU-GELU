@@ -1,0 +1,51 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.86482",
+   "Default View_TopLeft":"-116,-127",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port M_AXIS_0 -pg 1 -lvl 10 -x 2640 -y 310 -defaultsOSRD
+preplace port S_AXIS_0 -pg 1 -lvl 0 -x 0 -y 160 -defaultsOSRD
+preplace port port-id_aclk_0 -pg 1 -lvl 0 -x 0 -y 180 -defaultsOSRD
+preplace port port-id_aresetn_0 -pg 1 -lvl 0 -x 0 -y 200 -defaultsOSRD
+preplace inst mul1702_0 -pg 1 -lvl 3 -x 750 -y 250 -defaultsOSRD
+preplace inst expv2_0 -pg 1 -lvl 6 -x 1620 -y 380 -defaultsOSRD
+preplace inst Negative_0 -pg 1 -lvl 5 -x 1350 -y 360 -defaultsOSRD
+preplace inst reciprocal_para_0 -pg 1 -lvl 8 -x 2200 -y 420 -defaultsOSRD
+preplace inst add_one_0 -pg 1 -lvl 7 -x 1900 -y 400 -defaultsOSRD
+preplace inst shift_ram_0 -pg 1 -lvl 7 -x 1900 -y 220 -defaultsOSRD
+preplace inst axis_broadcaster_0 -pg 1 -lvl 1 -x 180 -y 180 -defaultsOSRD
+preplace inst shift_ram_gelu_0 -pg 1 -lvl 7 -x 1900 -y 80 -defaultsOSRD
+preplace inst axis_switch_1 -pg 1 -lvl 6 -x 1620 -y 190 -defaultsOSRD
+preplace inst axis_switch_2 -pg 1 -lvl 2 -x 470 -y 250 -defaultsOSRD
+preplace inst axis_switch_3 -pg 1 -lvl 4 -x 1050 -y 350 -defaultsOSRD
+preplace inst multiply_para_0 -pg 1 -lvl 9 -x 2490 -y 310 -defaultsOSRD
+preplace inst axis_switch_4 -pg 1 -lvl 8 -x 2200 -y 240 -defaultsOSRD
+preplace netloc aclk_0_1 1 0 9 30 260 340 330 620 340 900 450 1210 440 1480 460 1760 480 2030 500 2360J
+preplace netloc axis_switch_3_s_decode_err 1 4 4 1200J 490 NJ 490 NJ 490 2040
+preplace netloc rst_aclk_0_10M_peripheral_aresetn 1 0 9 20 270 330 340 610 350 890 250 1220 250 1490 270 1770 300 2050 340 NJ
+preplace netloc Negative_0_M_AXIS 1 5 1 N 360
+preplace netloc add_one_0_M_AXIS 1 7 1 N 400
+preplace netloc axis_broadcaster_0_M00_AXIS 1 1 5 N 170 NJ 170 NJ 170 NJ 170 NJ
+preplace netloc axis_broadcaster_0_M01_AXIS 1 1 1 340 190n
+preplace netloc axis_switch_1_M00_AXIS 1 6 1 1750 60n
+preplace netloc axis_switch_1_M01_AXIS 1 6 1 1750 190n
+preplace netloc axis_switch_2_M00_AXIS 1 2 1 N 230
+preplace netloc axis_switch_2_M01_AXIS 1 2 2 600 330 NJ
+preplace netloc axis_switch_3_M00_AXIS 1 4 1 N 340
+preplace netloc axis_switch_4_M00_AXIS 1 8 1 2350 230n
+preplace netloc expv2_0_M_AXIS 1 6 1 N 380
+preplace netloc mul1702_0_M_AXIS 1 3 1 880 250n
+preplace netloc multiply_para_0_M_AXIS 1 9 1 N 310
+preplace netloc reciprocal_para_0_M_AXIS 1 8 1 2350 300n
+preplace netloc shift_ram_0_M_AXIS 1 7 1 N 220
+preplace netloc shift_ram_gelu_0_M_AXIS 1 7 1 2030 80n
+preplace netloc S_AXIS_0_1 1 0 1 NJ 160
+levelinfo -pg 1 0 180 470 750 1050 1350 1620 1900 2200 2490 2640
+pagesize -pg 1 -db -bbox -sgen -120 0 2760 510
+"
+}
+{
+   "da_clkrst_cnt":"4"
+}
